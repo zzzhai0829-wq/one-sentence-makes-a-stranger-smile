@@ -8,9 +8,9 @@ Entry for the make.fun bounty **[One sentence that makes a stranger smile](https
 
 ## The sentence
 
-> Congratulations — you’ve just won a stranger’s smile for absolutely no reason at all: no purchase necessary, no expiry date, and it’s yours to keep or pass on to the next person you meet.
+> Congratulations — you’ve just won a stranger’s smile: no purchase necessary, no expiry date, no reason at all — and it’s yours to keep or pass on to the next person you meet.
 
-One sentence, 187 characters. The twist is framing a smile like a prize draw — "no purchase necessary, no expiry date" — so the reader gets the little thrill of winning something for nothing, and then the sentence hands the smile onward to the next stranger they meet. Warm, a bit cheeky, and it lands on the first read.
+One sentence, 174 characters. The twist is framing a smile like a prize draw — "no purchase necessary, no expiry date" — so the reader gets the little thrill of winning something for nothing, and then the sentence hands the smile onward to the next stranger they meet. Warm, a bit cheeky, and it lands on the first read.
 
 ## How it works
 

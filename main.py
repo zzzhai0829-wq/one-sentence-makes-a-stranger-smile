@@ -13,9 +13,9 @@ import os
 from pathlib import Path
 
 LINE = (
-    "Congratulations \u2014 you\u2019ve just won a stranger\u2019s smile for "
-    "absolutely no reason at all: no purchase necessary, no expiry date, "
-    "and it\u2019s yours to keep or pass on to the next person you meet."
+    "Congratulations \u2014 you\u2019ve just won a stranger\u2019s smile: no "
+    "purchase necessary, no expiry date, no reason at all \u2014 and it\u2019s "
+    "yours to keep or pass on to the next person you meet."
 )
 # The twist: a smile is framed like a prize draw - "no purchase necessary,
 # no expiry date" - so the reader gets the delight of winning something
